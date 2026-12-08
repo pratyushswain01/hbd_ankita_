@@ -9,7 +9,7 @@ const unsaid = [
   { title: "Something I admire", text: "You try to understand people and see things from their perspective. That kindness matters more than you may realise." },
   { title: "A wish I keep", text: "May you always find people and places where you feel respected, understood, safe and free to be yourself." },
   { title: "A simple truth", text: "I am grateful for the conversations we have shared. I don't want those memories to become expectations or pressure." },
-  { title: "One last little note", text: "You don't have to be mine to be someone I'll always wish the very best for. 🌷" },
+  { title: "One last little note", text: "You don't have to be mine to be someone I'll always wish the very best for." },
 ];
 
 const wishes = [
