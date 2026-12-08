@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120">
+<defs><radialGradient id="iris"><stop stop-color="#081c42"/><stop offset=".45" stop-color="#1678bb"/><stop offset="1" stop-color="#54c5db"/></radialGradient></defs>
+<path d="M8 60 Q90 -8 172 60 Q90 128 8 60Z" fill="#fff" stroke="#d8c8ef" stroke-width="5"/><path d="M25 60 Q90 9 155 60 Q90 111 25 60Z" fill="#e9f7ff"/><circle cx="90" cy="60" r="31" fill="url(#iris)"/><circle cx="90" cy="60" r="16" fill="#101a36"/><circle cx="80" cy="49" r="8" fill="#fff"/><circle cx="101" cy="72" r="3" fill="#fff"/>
+<path d="M90 8V0 M42 23 34 14 M138 23 146 14" stroke="#66c4df" stroke-width="4" stroke-linecap="round" class="rays"/>
+<style>.rays{animation:glow 2s ease-in-out infinite alternate;transform-origin:90px 60px}@keyframes glow{to{opacity:.25;stroke-width:7}}@media(prefers-reduced-motion:reduce){.rays{animation:none}}</style></svg>
