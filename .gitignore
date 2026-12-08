@@ -1,0 +1,25 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env
+.env*.local
+.vercel
+.DS_Store
+# Private memories never go into the repository (placeholders are allowed)
+private/photos/*
+!private/photos/placeholder-*.svg
+public/music/*
+!public/music/our-song.mp3
+
+.env.*
+!.env.example
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
