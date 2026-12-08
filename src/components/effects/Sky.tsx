@@ -60,10 +60,10 @@ export default function Sky({ petals, warp }: { petals: boolean; warp: boolean }
       ctx.globalAlpha = 1;
     };
 
-    const loop = (t: number) => { draw(t); raf = requestAnimationFrame(loop); };
+    const loop = (t: number) => { draw(still ? t * 0.45 : t); raf = requestAnimationFrame(loop); };
     resize();
     addEventListener("resize", resize);
-    if (!still) raf = requestAnimationFrame(loop);
+    raf = requestAnimationFrame(loop);
     return () => { cancelAnimationFrame(raf); removeEventListener("resize", resize); };
   }, []);
 
