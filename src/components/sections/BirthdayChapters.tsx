@@ -32,7 +32,7 @@ export default function BirthdayChapters() {
     <>
       <Section id="dedication" kicker="Chapter 02 · A birthday dedication" title="Today Is About Celebrating You">
         <motion.blockquote initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="glass mx-auto max-w-3xl rounded-[2rem] px-7 py-10 text-center sm:px-14 sm:py-14">
-          <span aria-hidden className="text-4xl">🌷</span>
+          <img src="/images/animated-tulip.svg" alt="" className="mx-auto h-20 w-16" />
           <p className="serif mt-5 text-2xl italic leading-relaxed text-silver sm:text-4xl">“If I could give you one thing today, it would be the ability to see yourself through the eyes of everyone who genuinely appreciates you.”</p>
           <p className="script mt-6 text-2xl text-pink">A day to celebrate Ankita</p>
         </motion.blockquote>
@@ -48,7 +48,7 @@ export default function BirthdayChapters() {
       <Section id="two-days" kicker="Chapter 06 · A small realisation" title="The Two Days I Noticed Your Absence">
         <div className="glass mx-auto max-w-3xl rounded-3xl p-7 text-center sm:p-11">
           <p className="serif text-xl leading-relaxed text-silver sm:text-2xl">“The college was the same, but something felt different. That's when I began to understand that your presence had quietly become important to me.”</p>
-          <div aria-hidden className="my-7 text-3xl tracking-[.6em] text-gold">✦ · ✧ · ✦</div>
+          <div aria-hidden className="my-7 flex items-center justify-center gap-4"><img src="/images/animated-evil-eye.svg" alt="" className="h-12 w-16 opacity-90" /><span className="h-px w-12 bg-gradient-to-r from-transparent via-gold to-transparent" /><img src="/images/animated-tulip.svg" alt="" className="h-14 w-10" /></div>
           <p className="text-silver/80">A little moment from the beginning of the story.</p>
         </div>
       </Section>
@@ -56,11 +56,11 @@ export default function BirthdayChapters() {
       <Section id="remember" kicker="Chapter 09 · Little details" title="Things I Remember About You">
         <div className="grid gap-4 sm:grid-cols-2">
           {[
-            ["🌷", "Tulips", "I remember that your favourite flower is a tulip."],
-            ["🎶", "Playlists and songs", "The music and little preferences you have shared."],
-            ["💬", "Our conversations", "The screenshots and small moments that remind me of things we talked about."],
-            ["✨", "The little details", "The things you may not notice about yourself, but that stay in my memory."],
-          ].map(([icon, title, text]) => <div key={title} className="glass rounded-3xl p-6 text-center"><div className="text-3xl">{icon}</div><h3 className="serif mt-3 text-2xl text-gold">{title}</h3><p className="mt-2 text-silver">{text}</p></div>)}
+            ["flower", "Tulips", "I remember that your favourite flower is a tulip."],
+            ["music", "Playlists and songs", "The music and little preferences you have shared."],
+            ["conversation", "Our conversations", "The screenshots and small moments that remind me of things we talked about."],
+            ["spark", "The little details", "The things you may not notice about yourself, but that stay in my memory."],
+          ].map(([kind, title, text]) => <div key={title} className="glass rounded-3xl p-6 text-center"><div className="flex h-20 items-center justify-center">{kind === "flower" ? <img src="/images/animated-tulip.svg" alt="" className="h-20 w-16" /> : <span className="serif text-3xl tracking-[.25em] text-gold">{kind === "music" ? "♫  ♪" : kind === "conversation" ? "✉" : "✧  ✦"}</span>}</div><h3 className="serif mt-3 text-2xl text-gold">{title}</h3><p className="mt-2 text-silver">{text}</p></div>)}
         </div>
       </Section>
 
@@ -73,7 +73,7 @@ export default function BirthdayChapters() {
 
       <Section id="tulips" kicker="Chapter 12 · Your favourite flower" title="A Little Tulip Chapter">
         <div className="mx-auto max-w-3xl rounded-[2rem] border border-pink/20 bg-gradient-to-br from-pink/10 via-transparent to-lilac/10 px-7 py-10 text-center sm:px-14">
-          <div className="flex justify-center gap-3 text-5xl" aria-hidden><span className="float">🌷</span><span className="float" style={{ animationDelay: ".8s" }}>🌷</span><span className="float" style={{ animationDelay: "1.6s" }}>🌷</span></div>
+          <div className="flex justify-center gap-5" aria-hidden>{[0,1,2].map((n) => <img key={n} src="/images/animated-tulip.svg" alt="" className="h-28 w-20" style={{ animationDelay: `${n * .45}s` }} />)}</div>
           <p className="serif mt-7 text-2xl italic leading-relaxed text-silver sm:text-3xl">“I remember your favourite flower. If every tulip carried a wish, I would fill an entire garden with wishes for you.”</p>
         </div>
       </Section>
@@ -81,7 +81,7 @@ export default function BirthdayChapters() {
       <Section id="garden" kicker="Chapter 13 · A little interactive surprise" title="A Garden of Birthday Wishes">
         <p className="mx-auto mb-8 max-w-xl text-center text-silver">Choose a tulip. Each one holds a small wish for your year ahead.</p>
         <div className="grid grid-cols-3 gap-3 sm:grid-cols-5">
-          {Array.from({ length: 10 }, (_, i) => <button key={i} onClick={() => setFlower(flower === i ? null : i)} aria-label={`Open tulip wish ${i + 1}`} aria-pressed={flower === i} className={`glass rounded-2xl p-4 text-4xl transition hover:-translate-y-2 ${flower === i ? "border-gold shadow-[0_0_30px_rgb(255_217_138/.3)]" : ""}`}>🌷</button>)}
+          {Array.from({ length: 10 }, (_, i) => <button key={i} onClick={() => setFlower(flower === i ? null : i)} aria-label={`Open tulip wish ${i + 1}`} aria-pressed={flower === i} className={`glass flex min-h-32 items-center justify-center rounded-2xl p-3 transition hover:-translate-y-2 ${flower === i ? "border-gold shadow-[0_0_30px_rgb(255_217_138/.3)]" : ""}`}><img src="/images/animated-tulip.svg" alt="" className="h-28 w-20" /></button>)}
         </div>
         <AnimatePresence mode="wait">
           {flower !== null && <motion.p key={flower} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} className="serif mx-auto mt-7 max-w-xl text-center text-2xl text-gold">{["May you find joy in the little things.", "May your dreams find their way to you.", "May you always feel understood.", "May new places bring you wonder.", "May your hard work bloom into success.", "May your days be filled with gentle happiness.", "May you always have the courage to grow.", "May peace find you wherever you go.", "May kindness return to you in beautiful ways.", "May this year be full of reasons to smile."][flower]}</motion.p>}
