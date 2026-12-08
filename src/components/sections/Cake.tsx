@@ -48,7 +48,7 @@ export default function Cake({ wish }: { wish: string }) {
       </div>
 
       <div className="mt-12 text-center">
-        <button className="btn-magic" onClick={() => setWished(!wished)}>{wished ? "Light the candles again" : "Make A Birthday Wish ✨"}</button>
+        <button className="btn-magic" onClick={() => setWished(!wished)}>{wished ? "Light the candles again" : "Make A Birthday Wish"}</button>
         <div aria-live="polite">
           {wished && (
             <motion.p initial={{ opacity: 0, y: 25 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1, duration: 1 }} className="glass serif mx-auto mt-8 max-w-xl rounded-3xl p-7 text-2xl italic text-balance">{wish}</motion.p>
