@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Personal content for Ankita's birthday experience.
  * Edit this file to change the poems, letter, timeline, and music.
  * No personal photographs are used in this version.
@@ -19,7 +19,14 @@ export const content = {
   },
 
   // Intentionally empty: this version uses poetry instead of a photo gallery.
-  photos: [] as { file: string; caption: string; date: string }[],
+  photos: [
+    { file: "ankita-memory-01.webp", caption: "A little moment in purple", date: "" },
+    { file: "ankita-memory-02.webp", caption: "A quiet, happy moment", date: "" },
+    { file: "ankita-memory-03.webp", caption: "A day in pink", date: "" },
+    { file: "ankita-memory-04.webp", caption: "A smile worth remembering", date: "" },
+    { file: "ankita-memory-05.webp", caption: "Under the open sky", date: "" },
+    { file: "ankita-memory-06.webp", caption: "A memory from the classroom", date: "" },
+  ] as { file: string; caption: string; date: string }[],
 
   poem: {
     title: "For Ankita, with love",

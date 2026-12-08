@@ -1,4 +1,4 @@
-const LINKS = [["home", "Home"], ["dedication", "Dedication"], ["story", "Our Story"], ["memories", "Poem"], ["magic", "You"], ["garden", "Tulips"], ["letter", "Letter"], ["wishes", "Wishes"], ["finale", "Finale"]];
+const LINKS = [["home", "Home"], ["dedication", "Dedication"], ["story", "Our Story"], ["memories", "Gallery"], ["magic", "You"], ["garden", "Tulips"], ["letter", "Letter"], ["wishes", "Wishes"], ["finale", "Finale"]];
 
 export default function Nav() {
   return (

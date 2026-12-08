@@ -12,6 +12,7 @@ import Cake from "./sections/Cake";
 import Finale from "./sections/Finale";
 import Hero from "./sections/Hero";
 import Letter from "./sections/Letter";
+import Memories from "./sections/Memories";
 import Poem from "./sections/Poem";
 import BirthdayChapters from "./sections/BirthdayChapters";
 import Special from "./sections/Special";
@@ -83,6 +84,7 @@ export default function Experience({ content }: { content: Content }) {
           <Nav />
           <main key={round} className="relative z-[2]">
             <Hero title={content.greeting.title} subtitle={content.greeting.subtitle} date={content.birthdayDate} show={stage === "inside"} />
+            <Memories photos={content.photos} />
             <BirthdayChapters />
             <Poem poem={content.poem} />
             <Letter text={content.letter} />

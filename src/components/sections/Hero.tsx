@@ -34,6 +34,8 @@ function Countdown({ date }: { date: string }) {
 export default function Hero({ title, subtitle, date, show }: { title: string; subtitle: string; date: string; show: boolean }) {
   return (
     <section id="home" className="relative flex min-h-svh flex-col items-center overflow-hidden px-5 pt-28 text-center">
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-0 bg-cover bg-center opacity-30" style={{ backgroundImage: "linear-gradient(180deg, rgba(19,10,42,.45), rgba(19,10,42,.82)), url('/api/photo/ankita-featured.webp')" }} />
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-0 bg-gradient-to-b from-[#130a2a]/30 via-transparent to-[#130a2a]/90" />
       <Clouds />
       <Moon className="right-[7%] top-[11%] h-20 w-20 sm:h-32 sm:w-32" />
       <Butterflies count={6} />
