@@ -1,5 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120">
-<defs><radialGradient id="iris"><stop stop-color="#081c42"/><stop offset=".45" stop-color="#1678bb"/><stop offset="1" stop-color="#54c5db"/></radialGradient></defs>
-<path d="M8 60 Q90 -8 172 60 Q90 128 8 60Z" fill="#fff" stroke="#d8c8ef" stroke-width="5"/><path d="M25 60 Q90 9 155 60 Q90 111 25 60Z" fill="#e9f7ff"/><circle cx="90" cy="60" r="31" fill="url(#iris)"/><circle cx="90" cy="60" r="16" fill="#101a36"/><circle cx="80" cy="49" r="8" fill="#fff"/><circle cx="101" cy="72" r="3" fill="#fff"/>
-<path d="M90 8V0 M42 23 34 14 M138 23 146 14" stroke="#66c4df" stroke-width="4" stroke-linecap="round" class="rays"/>
-<style>.rays{animation:glow 2s ease-in-out infinite alternate;transform-origin:90px 60px}@keyframes glow{to{opacity:.25;stroke-width:7}}@media(prefers-reduced-motion:reduce){.rays{animation:none}}</style></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 220" role="img" aria-label="Blue nazar protective charm">
+<defs>
+ <radialGradient id="glass" cx="32%" cy="25%"><stop stop-color="#fff" stop-opacity=".95"/><stop offset=".18" stop-color="#d8f5ff"/><stop offset=".58" stop-color="#49b9e9"/><stop offset="1" stop-color="#073b91"/></radialGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff0b5"/><stop offset=".48" stop-color="#d8a849"/><stop offset="1" stop-color="#8b5b21"/></linearGradient>
+</defs>
+<g class="charm">
+ <path d="M90 24V12c0-9 13-12 18-5 5 7-2 15-9 15" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+ <circle cx="90" cy="106" r="72" fill="url(#gold)"/>
+ <circle cx="90" cy="106" r="65" fill="#07377e" stroke="#fff0b5" stroke-width="2"/>
+ <circle cx="90" cy="106" r="53" fill="#f8fdff"/>
+ <circle cx="90" cy="106" r="42" fill="#38aee5"/>
+ <circle cx="90" cy="106" r="29" fill="#082c70"/>
+ <circle cx="90" cy="106" r="13" fill="#071a43"/>
+ <ellipse cx="72" cy="80" rx="13" ry="7" fill="#fff" opacity=".72" transform="rotate(-35 72 80)"/>
+ <circle cx="110" cy="128" r="4" fill="#fff" opacity=".75"/>
+ <path d="M90 178v12m-10-2 10 16 10-16" fill="none" stroke="url(#gold)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M72 204q18 10 36 0" fill="none" stroke="#48b9e8" stroke-width="3" stroke-linecap="round"/>
+</g>
+<style>
+.charm{transform-origin:90px 106px;animation:charmFloat 3.6s ease-in-out infinite}
+@keyframes charmFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-5px) rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){.charm{animation:none}}
+</style>
+</svg>
