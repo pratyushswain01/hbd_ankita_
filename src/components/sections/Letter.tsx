@@ -33,7 +33,7 @@ export default function Letter({ text }: { text: string }) {
               <motion.span className="absolute inset-x-[8%] top-[10%] h-[70%] rounded-md bg-[#fffaf0]" animate={{ y: stage === "opening" ? "-45%" : "0%" }} transition={{ delay: 0.5, duration: 0.6 }} />
               <span className="absolute inset-0 rounded-xl bg-gradient-to-t from-[#e9bfd8] to-[#f3d9ea] [clip-path:polygon(0_0,50%_56%,100%_0,100%_100%,0_100%)]" />
               <motion.span className="absolute inset-x-0 top-0 h-[58%] origin-top bg-gradient-to-b from-[#c9aeee] to-[#e6c3e0] [clip-path:polygon(0_0,100%_0,50%_100%)]" animate={{ rotateX: stage === "opening" ? 180 : 0 }} transition={{ duration: 0.6 }} />
-              {stage === "closed" && <span aria-hidden className="absolute left-1/2 top-[56%] grid h-14 w-14 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-gradient-to-br from-[#d9718f] to-[#8e2f5c] text-2xl shadow-lg">❤️</span>}
+              {stage === "closed" && <span aria-hidden className="absolute left-1/2 top-[56%] grid h-14 w-14 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-gradient-to-br from-[#d9718f] to-[#8e2f5c] shadow-lg"><span className="block h-5 w-5 rotate-45 rounded-sm bg-[#fff1f6]" /></span>}
             </button>
             <p className="script mt-5 text-2xl text-pink">Tap the envelope</p>
           </div>
