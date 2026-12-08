@@ -79,9 +79,12 @@ export default function BirthdayChapters() {
       </Section>
 
       <Section id="garden" kicker="Chapter 13 · A little interactive surprise" title="A Garden of Birthday Wishes">
-        <p className="mx-auto mb-8 max-w-xl text-center text-silver">Choose a tulip. Each one holds a small wish for your year ahead.</p>
+        <p className="mx-auto mb-8 max-w-xl text-center text-silver">Choose a tulip or a little nazar charm. Each one holds a small wish for your year ahead.</p>
         <div className="grid grid-cols-3 gap-3 sm:grid-cols-5">
-          {Array.from({ length: 10 }, (_, i) => <button key={i} onClick={() => setFlower(flower === i ? null : i)} aria-label={`Open tulip wish ${i + 1}`} aria-pressed={flower === i} className={`glass flex min-h-32 items-center justify-center rounded-2xl p-3 transition hover:-translate-y-2 ${flower === i ? "border-gold shadow-[0_0_30px_rgb(255_217_138/.3)]" : ""}`}><img src="/images/animated-tulip.svg" alt="" className="h-28 w-20" /></button>)}
+          {Array.from({ length: 10 }, (_, i) => {
+            const isCharm = [2, 6, 9].includes(i);
+            return <button key={i} onClick={() => setFlower(flower === i ? null : i)} aria-label={`Open birthday wish ${i + 1}${isCharm ? ", protective nazar charm" : ", tulip"}`} aria-pressed={flower === i} className={`glass flex min-h-32 items-center justify-center rounded-2xl p-3 transition hover:-translate-y-2 ${flower === i ? "border-gold shadow-[0_0_30px_rgb(255_217_138/.3)]" : ""}`}><img src={isCharm ? "/images/animated-evil-eye.svg" : "/images/animated-tulip.svg"} alt="" className={isCharm ? "h-28 w-24" : "h-28 w-20"} /></button>;
+          })}
         </div>
         <AnimatePresence mode="wait">
           {flower !== null && <motion.p key={flower} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} className="serif mx-auto mt-7 max-w-xl text-center text-2xl text-gold">{["May you find joy in the little things.", "May your dreams find their way to you.", "May you always feel understood.", "May new places bring you wonder.", "May your hard work bloom into success.", "May your days be filled with gentle happiness.", "May you always have the courage to grow.", "May peace find you wherever you go.", "May kindness return to you in beautiful ways.", "May this year be full of reasons to smile."][flower]}</motion.p>}
