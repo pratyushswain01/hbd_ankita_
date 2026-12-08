@@ -10,7 +10,7 @@ export const content = {
   entry: {
     line1: "A little world, made for someone wonderful...",
     line2: "ANKITA — A WORLD OF HER OWN 🌷",
-    button: "Enter Her World",
+    button: "Enter My World",
   },
 
   greeting: {
