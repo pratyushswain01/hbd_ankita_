@@ -43,5 +43,12 @@ dialog.lightbox::backdrop { background: rgb(10 4 26 / .9); backdrop-filter: blur
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
+  /* Keep the decorative birthday scene alive, but soften and slow its motion. */
+  .wander { animation-duration: 32s; }
+  .flap { animation-duration: 1.8s; }
+  .float { animation-duration: 10s; }
+  .twinkle, .pulse-glow { animation-duration: 5s; }
+  .rise { animation-duration: 18s; }
+  .flame { animation-duration: 1.2s; }
+  .btn-magic, button, a { transition-duration: .2s; }
 }
