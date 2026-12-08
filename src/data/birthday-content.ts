@@ -9,7 +9,7 @@ export const content = {
 
   entry: {
     line1: "A little world, made for someone wonderful...",
-    line2: "ANKITA — A WORLD OF HER OWN 🌷",
+    line2: "ANKITA — A WORLD OF HER OWN",
     button: "Enter My World",
   },
 
@@ -22,7 +22,7 @@ export const content = {
   photos: [] as { file: string; caption: string; date: string }[],
 
   poem: {
-    title: "For Ankita, with love 🌷",
+    title: "For Ankita, with love",
     text: `Somewhere between a borrowed notebook
 and a number asked with little hesitation,
 you became more than a passing fascination.
@@ -56,7 +56,7 @@ your quiet charm, your soul so lovely.`,
 
   letter: `Dear Ankita,
 
-Happy Birthday! 🌷
+Happy Birthday!
 
 I wanted to leave you a few words today, not a long story—just a little reminder of how special you are.
 
@@ -74,14 +74,14 @@ Thank you for being a lovely part of my story. Keep smiling, keep growing, and k
 
 With affection and warmest wishes,
 
-Satish ❤️` ,
+Satish.` ,
 
   reasons: [
-    { icon: "🌷", title: "Your favourite flower", message: "Like a tulip, you bring a little colour and warmth into the world around you." },
-    { icon: "✨", title: "Your eyes and smile", message: "The little expressions and the smile that I find so difficult to describe." },
-    { icon: "🖤", title: "That little black bindi", message: "One of those simple details that has become unforgettable to me." },
-    { icon: "🕊️", title: "Your thoughtful heart", message: "I admire the way you try to understand people and see things from their perspective." },
-    { icon: "🌸", title: "The person you are", message: "Beyond appearances, I admire your kindness, thoughts, simplicity and individuality." },
+    { icon: "flower", title: "Your favourite flower", message: "Like a tulip, you bring a little colour and warmth into the world around you." },
+    { icon: "spark", title: "Your eyes and smile", message: "The little expressions and the smile that I find so difficult to describe." },
+    { icon: "bindi", title: "That little black bindi", message: "One of those simple details that has become unforgettable to me." },
+    { icon: "dove", title: "Your thoughtful heart", message: "I admire the way you try to understand people and see things from their perspective." },
+    { icon: "blossom", title: "The person you are", message: "Beyond appearances, I admire your kindness, thoughts, simplicity and individuality." },
   ],
 
   // Timeline wording is taken directly from the personal birthday letter and the six chapter labels supplied by Pratyush.
@@ -118,9 +118,9 @@ Satish ❤️` ,
     },
   ],
 
-  wish: "May your favourite flowers always find their way to you. May your eyes keep their sparkle, your smile stay bright, and your dreams find beautiful paths. Happy Birthday, Ankita. 🌷",
+  wish: "May your favourite flowers always find their way to you. May your eyes keep their sparkle, your smile stay bright, and your dreams find beautiful paths. Happy Birthday, Ankita.",
 
-  secret: "A little secret, Ankita: somewhere in this universe, there will always be a quiet wish for your happiness. 🌷",
+  secret: "A little secret, Ankita: somewhere in this universe, there will always be a quiet wish for your happiness.",
 
   music: {
     src: "/music/our-song.mp3",
@@ -132,8 +132,8 @@ Satish ❤️` ,
 
   final: {
     line: "You don't have to be mine to be someone I'll always wish the very best for.",
-    greeting: "Happy Birthday, Ankita ❤️",
-    signature: "With affection, admiration and endless good wishes. 🌷",
+    greeting: "Happy Birthday, Ankita",
+    signature: "With affection, admiration and endless good wishes.",
   },
 };
 
