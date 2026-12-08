@@ -15,7 +15,9 @@ export default function Finale({ final, onReplay }: { final: Content["final"]; o
       <Moon className="left-[8%] top-[10%] h-14 w-14 sm:h-24 sm:w-24" />
       <Butterflies count={7} />
       <div aria-hidden className="pointer-events-none absolute inset-0">
-        {Array.from({ length: 14 }, (_, i) => <span key={i} className="rise absolute bottom-0" style={{ left: `${rand(i, 11) * 94}%`, fontSize: 14 + rand(i, 12) * 18, animationDuration: `${7 + rand(i, 13) * 6}s`, animationDelay: `-${rand(i, 14) * 10}s` }}>{i % 2 ? "💗" : "💜"}</span>)}
+        <img src="/images/animated-tulip.svg" alt="" className="absolute bottom-[22%] left-[5%] h-28 w-20 opacity-75" />
+        <img src="/images/animated-evil-eye.svg" alt="" className="absolute right-[6%] top-[26%] h-16 w-24 opacity-70" />
+        {Array.from({ length: 14 }, (_, i) => <span key={i} className="rise absolute bottom-0" style={{ left: `${rand(i, 11) * 94}%`, fontSize: 14 + rand(i, 12) * 18, animationDuration: `${7 + rand(i, 13) * 6}s`, animationDelay: `-${rand(i, 14) * 10}s` }}>{i % 2 ? "✧" : "❀"}</span>)}
       </div>
       <div className="relative z-10 mt-[6vh]">
         <motion.h2 {...show(0)} className="serif mx-auto max-w-3xl text-4xl italic leading-snug text-balance drop-shadow-[0_0_20px_#130a2a] sm:text-6xl">{final.line}</motion.h2>
