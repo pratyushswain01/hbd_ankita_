@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Content } from "@/data/birthday-content";
 import Sky from "./effects/Sky";
 import Entry from "./Entry";
+import BirthdayReveal from "./BirthdayReveal";
 import MusicPlayer, { type PlayerHandle } from "./MusicPlayer";
 import Nav from "./Nav";
 import SecretStar from "./SecretStar";
@@ -16,36 +17,69 @@ import BirthdayChapters from "./sections/BirthdayChapters";
 import Special from "./sections/Special";
 import Timeline from "./sections/Timeline";
 
+type Stage = "entry" | "entering" | "reveal" | "revealing" | "inside";
+
 export default function Experience({ content }: { content: Content }) {
-  const [stage, setStage] = useState<"entry" | "entering" | "inside">("entry");
+  const [stage, setStage] = useState<Stage>("entry");
   const [round, setRound] = useState(0);
   const player = useRef<PlayerHandle>(null);
 
   useEffect(() => {
     document.documentElement.style.overflow = stage === "inside" ? "" : "hidden";
-    if (stage !== "entering") return;
-    const t = setTimeout(() => setStage("inside"), 2600);
-    return () => clearTimeout(t);
+
+    if (stage === "entering") {
+      const timer = setTimeout(() => setStage("reveal"), 1800);
+      return () => clearTimeout(timer);
+    }
+
+    if (stage === "revealing") {
+      const timer = setTimeout(() => setStage("inside"), 1500);
+      return () => clearTimeout(timer);
+    }
   }, [stage]);
 
   const enter = () => {
     setStage("entering");
-    if (content.music.startOnEnter) player.current?.play(); // inside the click, so browsers allow it
+    if (content.music.startOnEnter) player.current?.play();
   };
+
+  const openGift = () => setStage("revealing");
+
   const replay = () => {
     window.scrollTo({ top: 0, behavior: "instant" });
-    setRound((r) => r + 1); // resets letter, cards, cake; music keeps playing
+    setRound((r) => r + 1);
     setStage("entry");
   };
+
+  const showingEntry = stage === "entry" || stage === "entering";
+  const showingReveal = stage === "reveal" || stage === "revealing";
 
   return (
     <MotionConfig reducedMotion="user">
       <div className="night min-h-svh">
-        <Sky petals={stage !== "entry"} warp={stage === "entering"} />
-        <AnimatePresence>
-          {stage !== "inside" && <Entry key={round} content={content} entering={stage === "entering"} onEnter={enter} />}
+        <Sky petals={stage !== "entry"} warp={stage === "entering" || stage === "revealing"} />
+        <AnimatePresence mode="wait">
+          {showingEntry && (
+            <Entry
+              key={`entry-${round}`}
+              content={content}
+              entering={stage === "entering"}
+              onEnter={enter}
+            />
+          )}
+          {showingReveal && (
+            <BirthdayReveal
+              key={`birthday-reveal-${round}`}
+              entering={stage === "revealing"}
+              onContinue={openGift}
+            />
+          )}
         </AnimatePresence>
-        <div inert={stage !== "inside"} className={`relative z-[2] transition-opacity duration-1000 ${stage === "inside" ? "opacity-100" : "opacity-0"}`}>
+
+        <div
+          inert={stage !== "inside"}
+          className={`relative z-[2] transition-opacity duration-1000 ${stage === "inside" ? "opacity-100" : "opacity-0"}`}
+        >
           <Nav />
           <main key={round} className="relative z-[2]">
             <Hero title={content.greeting.title} subtitle={content.greeting.subtitle} date={content.birthdayDate} show={stage === "inside"} />
