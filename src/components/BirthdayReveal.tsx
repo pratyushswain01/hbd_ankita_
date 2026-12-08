@@ -21,10 +21,10 @@ export default function BirthdayReveal({
       transition={{ duration: entering ? 1.1 : 1.25, ease: "easeOut" }}
     >
       <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute left-[12%] top-[16%] text-2xl text-gold twinkle">✦</div>
-        <div className="absolute right-[14%] top-[23%] text-xl text-pink twinkle">✧</div>
-        <div className="absolute left-[20%] bottom-[20%] text-xl text-lilac twinkle">✧</div>
-        <div className="absolute right-[18%] bottom-[17%] text-2xl text-gold twinkle">✦</div>
+        <img src="/images/animated-evil-eye.svg" alt="" className="absolute left-[8%] top-[17%] h-14 w-20 opacity-80" />
+        <img src="/images/animated-tulip.svg" alt="" className="absolute right-[8%] top-[18%] h-24 w-16" />
+        <img src="/images/animated-tulip.svg" alt="" className="absolute bottom-[12%] left-[10%] h-20 w-14 opacity-80" />
+        <span className="absolute bottom-[18%] right-[12%] text-2xl text-gold twinkle">✧</span>
         <div className="absolute inset-x-0 top-1/2 mx-auto h-72 w-72 -translate-y-1/2 rounded-full bg-fuchsia-300/10 blur-3xl sm:h-96 sm:w-96" />
       </div>
 
@@ -40,7 +40,7 @@ export default function BirthdayReveal({
           animate={{ y: [0, -9, 0], rotate: [0, -5, 5, 0] }}
           transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
         >
-          🎂
+          <span className="serif text-5xl text-gold">A little celebration</span>
         </motion.div>
 
         <p className="script text-2xl text-pink sm:text-3xl">A day made a little more magical</p>
@@ -57,9 +57,7 @@ export default function BirthdayReveal({
 
         <div className="my-8 flex items-center justify-center gap-3 text-pink" aria-hidden>
           <span className="h-px w-12 bg-pink/40" />
-          <span>✦</span>
-          <span className="text-xl">🌷</span>
-          <span>✦</span>
+          <img src="/images/animated-tulip.svg" alt="" className="h-12 w-9" />
           <span className="h-px w-12 bg-pink/40" />
         </div>
 
